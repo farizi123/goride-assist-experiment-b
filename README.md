@@ -9,7 +9,7 @@ Objek kajian worksheet adalah aplikasi Gojek, khususnya GoRide dengan konteks Go
 
 ## 2. Dasar Worksheet dan Batas Bukti
 - **Worksheet 1 — UX Detective:** pengamatan awal proses GoRide; masalah utama yang dipilih saat itu adalah ketidakpastian menentukan titik penjemputan. Isu kendaraan dan pembayaran kombinasi juga dicatat sebagai isu tambahan untuk diteliti.
-- **Worksheet 2 — Design Challenge:** dirujuk oleh Worksheet 3 dan 4, tetapi file Worksheet 2 tidak tersedia pada bahan yang dapat diakses saat penyusunan. Rincian yang tidak tampak tidak direkonstruksi atau diklaim sebagai isi asli.
+- **Worksheet 2 — Design Challenge:** tersedia dalam bahan proyek dan dirujuk oleh Worksheet 3 dan 4. Worksheet 2 menetapkan **Problem Statement** dan **How Might We (HMW)** utama mengenai ketidakpastian menentukan titik penjemputan bagi mahasiswa pengguna GoRide agar proses penjemputan jelas dan tidak membingungkan. Masalah utama titik penjemputan ini dibedakan dari temuan/topik tambahan mengenai identifikasi kendaraan dan pembayaran kombinasi yang berkembang pada tahap lanjutan.
 - **Worksheet 3 — User and Stakeholder:** mahasiswa pengguna GoRide sebagai pengguna utama; pengemudi sebagai pengguna pendukung; tim operasional, tim produk/UX, customer support, dan ekosistem pembayaran sebagai stakeholder yang relevansinya perlu divalidasi.
 - **Worksheet 4 — UX Research Plan:** fokus riset utamanya bagaimana mahasiswa menentukan dan memastikan titik penjemputan, konteks yang menimbulkan ketidakpastian, strategi memeriksa lokasi, serta dampaknya. Dokumen ini adalah rencana riset, bukan hasil riset.
 - **Worksheet 5 — User Interview:** tersedia panduan dan lembar pencatatan R1–R3, tetapi lembar hasil wawancara yang tersedia belum terisi. PRD tidak mengklaim pola lintas responden atau kutipan wawancara.
@@ -18,7 +18,7 @@ Objek kajian worksheet adalah aplikasi Gojek, khususnya GoRide dengan konteks Go
 - **Worksheet 8 — UX Requirements:** menetapkan 10 kebutuhan UX dan prioritas MoSCoW. Daftar di bawah dipertahankan.
 
 ### Perkembangan fokus antarworksheet
-Worksheet 1–4 memusatkan masalah awal pada titik penjemputan. Worksheet 5 menggali titik penjemputan dan mengeksplorasi kendaraan serta pembayaran sebagai topik tambahan. Worksheet 6–8 memuat konteks GoRide Hemat dengan isu kendaraan, pencarian pengemudi, pembayaran, dan 10 UX Requirements. PRD mengakomodasi perkembangan tersebut tanpa menyamakan status bukti semua isu.
+Worksheet 1–4 (termasuk Problem Statement dan How Might We utama pada Worksheet 2 tentang ketidakpastian menentukan titik penjemputan bagi mahasiswa pengguna GoRide) memusatkan masalah utama pada titik penjemputan. Temuan tambahan mengenai identifikasi kendaraan dan pembayaran kombinasi dicatat terpisah sejak pengamatan awal (Worksheet 1), digali lebih lanjut sebagai topik eksplorasi di Worksheet 5, serta dikonsolidasikan bersama konteks GoRide Hemat pada Worksheet 6–8 menjadi 10 UX Requirements. PRD mengakomodasi perkembangan tersebut dengan membedakan masalah utama titik penjemputan dari temuan tambahan serta menjaga status bukti masing-masing isu.
 
 ## 3. Masalah Pengguna
 1. Pengguna memerlukan informasi pengemudi/kendaraan yang mudah dikenali untuk membandingkan informasi aplikasi dengan kendaraan yang datang.
@@ -71,44 +71,56 @@ Dashboard/ringkasan simulasi; informasi pengemudi dan kendaraan contoh; pencocok
 Integrasi resmi Gojek; pemesanan nyata; pencarian pengemudi real-time; GPS/peta navigasi/pelacakan; verifikasi identitas otomatis; pemrosesan uang nyata/transfer/e-wallet/QRIS; penyimpanan PIN/OTP/kata sandi/nomor kartu; klaim kebijakan pembayaran aktual; sistem dispatch atau penilaian pengemudi.
 
 ## 8. Fitur Utama dan Kriteria Tingkat Tinggi
-- **F-01 Informasi pengemudi/kendaraan (UX-01/02):** nama tampilan, jenis/model, warna, nomor polisi contoh, label simulasi.
-- **F-02 Pencocokan kendaraan (UX-03):** pilihan Cocok/Tidak cocok; status pilihan terlihat; jika tidak cocok tampilkan peringatan dan arahan aman; bukan verifikasi otomatis.
-- **F-03 Titik penjemputan (UX-04):** input lokasi wajib dan petunjuk opsional; ringkasan tersimpan; tanpa GPS real-time.
-- **F-04 Pilihan pembayaran (UX-05):** tunai, digital simulasi, atau kombinasi.
-- **F-05 Pembayaran kombinasi (UX-06):** input nominal per metode; hitung total dan sisa; konfirmasi hanya jika total alokasi tepat sama dengan total biaya.
-- **F-06 Rincian biaya (UX-07):** total biaya, alokasi per metode, total teralokasi, sisa dalam Rupiah.
-- **F-07 Status (UX-08):** status awal dan “Simulasi selesai”; tidak menyatakan transaksi sungguhan.
-- **F-08 Informasi perjalanan (UX-09):** jemput, tujuan, pengemudi, kendaraan, biaya, status.
-- **F-09 Pengalaman praktis (UX-10):** pertahankan input, feedback jelas, kurangi langkah yang tidak perlu.
+- **F-01 Informasi pengemudi/kendaraan (UX-01/02):** nama tampilan fiktif, ID simulasi, jenis/model, warna, nomor polisi contoh, label simulasi.
+- **F-02 Pencocokan kendaraan (UX-03):** pilihan Cocok/Tidak cocok pada halaman Pengemudi & Kendaraan; status pilihan terlihat; jika Tidak cocok tampilkan peringatan keselamatan, pengguna dapat kembali memeriksa informasi kendaraan, dan simulasi tidak boleh ditandai selesai; bukan verifikasi otomatis.
+- **F-03 Titik penjemputan (UX-04):** input lokasi wajib (nilai awal kosong agar validasi dapat diuji) dan petunjuk opsional; ringkasan tersimpan; tanpa GPS real-time.
+- **F-04 Pilihan pembayaran (UX-05):** tunai (otomatis mengisi total biaya), digital simulasi (otomatis mengisi total biaya), atau kombinasi; saat berpindah metode, nominal yang tidak digunakan diatur menjadi nol.
+- **F-05 Pembayaran kombinasi (UX-06):** pengguna dapat mengetik nominal tunai dan digital simulasi (termasuk kurang atau lebih dari total biaya untuk menampilkan selisih langsung); kedua nominal pada mode kombinasi wajib lebih dari nol (`> 0`); hitung total dan selisih langsung; konfirmasi hanya aktif jika total alokasi tepat sama dengan total biaya.
+- **F-06 Rincian biaya (UX-07):** total biaya simulasi (`Rp18.000` sebagai fixture pengujian), alokasi per metode, total teralokasi, sisa/selisih dalam integer Rupiah.
+- **F-07 Status (UX-08):** status awal belum dikonfirmasi dan berubah ke “Simulasi selesai” hanya setelah seluruh syarat validasi terpenuhi (termasuk kendaraan Cocok, lokasi jemput terisi, dan total pembayaran tepat); tidak menyatakan transaksi sungguhan.
+- **F-08 Informasi perjalanan (UX-09):** jemput, petunjuk lokasi, tujuan, pengemudi, kendaraan, biaya, status.
+- **F-09 Pengalaman praktis (UX-10):** struktur 6 halaman utama yang mendukung 8 aktivitas interaksi, pertahankan input saat berpindah halaman dan refresh (via LocalStorage), feedback jelas, kurangi langkah yang tidak perlu.
 
 ## 9. Alur Pengguna
-Buka aplikasi → lihat ringkasan simulasi → periksa pengemudi/kendaraan → tandai kecocokan → periksa lokasi jemput/petunjuk → tinjau tujuan dan perjalanan → lihat biaya → pilih metode → isi nominal bila kombinasi → validasi → tinjau ringkasan → konfirmasi simulasi → lihat status akhir.
+Enam halaman utama mendukung delapan aktivitas interaksi:
+1. **Beranda** — lihat ringkasan simulasi dan mulai tinjauan.
+2. **Pengemudi & Kendaraan** — periksa detail pengemudi/kendaraan dan tandai kecocokan (`Cocok`/`Tidak cocok`).
+3. **Titik Penjemputan** — isi lokasi penjemputan wajib (awal kosong) dan petunjuk opsional.
+4. **Informasi Perjalanan** — tinjau ringkasan rute, jemput, tujuan, pengemudi/kendaraan, dan biaya.
+5. **Pembayaran** — pilih metode (`Tunai`, `Digital simulasi`, atau `Kombinasi`), atur nominal (bila kombinasi), dan pantau validasi selisih langsung.
+6. **Ringkasan Akhir** — tinjau keseluruhan rincian, lakukan konfirmasi simulasi bila seluruh syarat valid terpenuhi, dan lihat status akhir.
 
 ## 10. Aturan Bisnis
-- Nilai uang disimpan sebagai integer Rupiah.
-- Alokasi tidak boleh negatif.
-- Input non-numerik/invalid ditolak.
-- Total alokasi tidak boleh melebihi biaya.
-- Konfirmasi hanya jika total alokasi sama dengan biaya.
-- Metode yang tidak dipilih tidak boleh memiliki alokasi positif.
-- Status berubah hanya setelah konfirmasi valid.
+- Nilai uang disimpan dan dihitung sebagai integer Rupiah (`Rp18.000` = `18000` pada fixture pengujian).
+- Nominal alokasi negatif dan input non-numerik ditolak.
+- Pengguna boleh mengetik nominal kombinasi yang kurang atau lebih dari total biaya agar selisih tampil secara langsung, namun konfirmasi simulasi diblokir jika total alokasi tidak sama persis dengan total biaya.
+- Pada metode tunggal (`Tunai` atau `Digital simulasi`), nominal metode terpilih otomatis mengisi total biaya dan metode yang tidak dipilih bernilai `0`.
+- Pada metode `Kombinasi`, nominal tunai dan digital simulasi masing-masing wajib lebih dari nol (`> 0`) dan jumlahnya wajib sama persis dengan total biaya.
+- Ketika pengguna berganti metode pembayaran, nominal metode yang tidak digunakan harus direset menjadi `0`.
+- Konfirmasi simulasi hanya dapat dilakukan jika status kendaraan adalah `Cocok` (status `Tidak cocok` memblokir penyelesaian simulasi), lokasi penjemputan terisi, dan alokasi pembayaran tepat sama dengan total biaya.
+- Status berubah ke “Simulasi selesai” hanya setelah konfirmasi valid.
 - Data kendaraan/trip/pembayaran selalu diberi label simulasi.
 - Jangan meminta atau menyimpan kredensial sensitif.
 
 ## 11. Kebutuhan Nonfungsional
-Bahasa Indonesia; responsif mobile/desktop; aksesibilitas dasar (kontras, label, fokus keyboard, status tidak hanya warna); konsistensi; perhitungan integer Rupiah; tanpa data pribadi/transaksi nyata; source code modular; instruksi menjalankan proyek jelas.
+Bahasa Indonesia; responsif mobile/desktop; aksesibilitas dasar (kontras memadai, label terlihat, fokus keyboard logis dan terlihat, ARIA live feedback untuk validasi dinamis, status tidak hanya warna); konsistensi antar-halaman; perhitungan integer Rupiah; tanpa data pribadi/transaksi nyata; implementasi modular menggunakan HTML, CSS, JavaScript dengan build tool Vite, pengujian unit Vitest, pengujian browser Playwright, persistensi simulasi LocalStorage, dan target deployment Vercel; instruksi menjalankan proyek jelas.
 
 ## 12. Data Simulasi
-Trip: ID, lokasi jemput, petunjuk, tujuan, biaya, status. Driver: ID dan nama tampilan. Vehicle: jenis/model, warna, nomor contoh. Vehicle check: status pilihan pengguna. Payment allocation: metode, nominal, total, sisa, status.
+Fixture pengujian menggunakan total biaya simulasi `Rp18.000` (`18000`) dan lokasi penjemputan awal kosong (`""`).
+- **Trip:** ID simulasi, lokasi jemput (awal kosong), petunjuk opsional, tujuan fiktif, biaya (`18000`), status awal belum dikonfirmasi.
+- **Driver:** ID simulasi dan nama tampilan fiktif.
+- **Vehicle:** jenis/model, warna, nomor polisi contoh (seluruhnya fiktif dan berlabel simulasi).
+- **Vehicle check:** status pilihan pengguna (`unselected` / `matched` / `mismatch`).
+- **Payment allocation:** metode (`cash` / `digital` / `combination`), nominal tunai, nominal digital simulasi, total teralokasi, selisih/sisa, status.
 
 ## 13. Indikator Keberhasilan
-Semua Must Have dapat didemonstrasikan; Should Have dapat diuji; Could Have diimplementasikan proporsional atau dicatat sebagai pengembangan; pencocokan memiliki dua status; alokasi tepat dapat dikonfirmasi; alokasi kurang/lebih ditolak; ringkasan konsisten; mobile/desktop berfungsi; tidak ada klaim integrasi/transaksi nyata.
+Semua Must Have dapat didemonstrasikan; Should Have dapat diuji; Could Have diimplementasikan proporsional; pencocokan memiliki dua status dan `Tidak cocok` mencegah penyelesaian simulasi; lokasi jemput awal kosong tervalidasi; alokasi tepat dapat dikonfirmasi; alokasi kurang/lebih menampilkan selisih langsung dan ditolak; ringkasan konsisten; mobile/desktop berfungsi; uji unit Vitest dan uji browser Playwright lulus; tidak ada klaim integrasi/transaksi nyata.
 
 ## 14. Asumsi dan Batasan
-Persona Ari provisional; Worksheet 5 yang tersedia belum berisi jawaban R1–R3; Worksheet 4 adalah rencana riset; frekuensi/prevalensi masalah belum dapat disimpulkan; pengalaman kendaraan dan pembayaran perlu dibandingkan dengan responden serta aturan aktual; Worksheet 2 tidak tersedia sebagai file sumber; prototipe bukan sistem resmi Gojek.
+Persona Ari provisional; Worksheet 5 yang tersedia belum berisi jawaban R1–R3; Worksheet 4 adalah rencana riset; frekuensi/prevalensi masalah belum dapat disimpulkan; pengalaman kendaraan dan pembayaran perlu dibandingkan dengan responden serta aturan aktual; Worksheet 2 menetapkan Problem Statement dan How Might We utama pada ketidakpastian titik penjemputan (terpisah dari temuan tambahan kendaraan dan pembayaran kombinasi); prototipe bukan sistem resmi Gojek.
 
 ## 15. Dokumen Eksperimen B
-`UI-SPEC.md`, `DESIGN-SYS.md`, `INTERACTION.md`, `ACCEPTANCE.md`, `AGENTS.md`, `.agents/skills/goride-assist-ux/SKILL.md`, dan `CHANGELOG.md`. Dokumen pendukung memperinci PRD dan tidak boleh bertentangan. Jika ada konflik, laporkan sebelum implementasi.
+`UI-SPEC.md`, `DESIGN-SYS.md`, `INTERACTION.md`, `ACCEPTANCE.md`, `AGENTS.md`, `SOURCE-MAPPING.md`, `README-PAKET.md`, `.agents/skills/goride-assist-ux/SKILL.md` (beserta `references/` dan `examples/`), dan `CHANGELOG.md`. Dokumen pendukung memperinci PRD dan tidak boleh bertentangan. Jika ada konflik, laporkan sebelum implementasi.
 
 ## 16. Status
-Eksperimen B — PRD + UX Skill + dokumentasi lengkap. Repository direncanakan: `goride-assist-experiment-b`. Dokumen ini draf untuk ditinjau. Source code dan deployment belum dibuat/diverifikasi.
+Eksperimen B — PRD + UX Skill + dokumentasi lengkap telah direvisi dan diselaraskan sebelum implementasi. Repository: `goride-assist-experiment-b`. Source code dan deployment belum dibuat/diverifikasi hingga persetujuan tahap implementasi.

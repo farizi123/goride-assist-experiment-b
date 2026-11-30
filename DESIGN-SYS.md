@@ -20,20 +20,26 @@ Clarity first; transparansi data; konsistensi; aksesibilitas; mobile-first.
 | `--color-success` | `#18794E` | Berhasil |
 | `--color-warning` | `#9A6700` | Peringatan |
 | `--color-danger` | `#B42318` | Error/tidak cocok |
+| `--color-on-primary` | `#FFFFFF` | Teks di atas tombol/latar primary |
+| `--color-focus` | `#0E4D41` | Outline/focus ring keyboard (tebal minimal 2–3 px) |
+| `--color-success-bg` | `#E8F6EE` | Latar badge/alert sukses |
+| `--color-warning-bg` | `#FEF6E6` | Latar badge/alert peringatan |
+| `--color-danger-bg` | `#FDECEB` | Latar badge/alert error/tidak cocok |
 
-Status harus disertai teks/icon, bukan warna saja.
+Status harus disertai teks/icon, bukan warna saja. Seluruh pasangan teks dan latar belakang wajib memenuhi rasio kontras minimum WCAG AA (≥ 4.5:1 untuk teks normal, ≥ 3:1 untuk komponen UI/fokus).
 
 ## 4. Tipografi dan Spacing
 Font system UI sans-serif. H1 28–32 px desktop/24–28 px mobile; H2 20–24 px; H3 16–18 px; body 16 px; line-height sekitar 1.5. Skala spacing 4, 8, 12, 16, 24, 32, 40, 48 px.
 
-## 5. Komponen
+## 5. Komponen dan State
 - Button: primary, secondary, destructive sesuai konteks; disabled tetap terbaca.
 - Card: kelompokkan informasi pengemudi, kendaraan, trip, pembayaran.
 - Form: label terlihat, placeholder bukan label, error dekat field.
 - Status: success, warning, error, informational; selalu sertakan teks.
+- Seluruh komponen interaktif wajib mendefinisikan state (`default`, `hover`, `focus`, `selected`, `disabled`, `empty`, `error`, `success`) sesuai matriks pada `.agents/skills/goride-assist-ux/references/component-states.md`.
 
 ## 6. Iconografi dan Layout
-Ikon sederhana dan konsisten; ikon tidak menggantikan label. Mobile-first; lebar konten desktop sekitar 1100–1200 px; grid fleksibel; tidak ada scroll horizontal. Hindari avatar/foto yang mengesankan identitas nyata.
+Ikon sederhana dan konsisten; ikon tidak menggantikan label. Mobile-first (`< 768 px` satu kolom, area sentuh minimal 44×44 px); desktop (`≥ 768 px`) lebar konten maksimal 1100–1200 px dengan grid fleksibel; tidak ada scroll horizontal. Hindari avatar/foto yang mengesankan identitas nyata.
 
 ## 7. Motion
 Animasi singkat dan fungsional; jangan menghambat tugas; hormati reduced motion.
