@@ -1,0 +1,20 @@
+{
+  "name": "goride-assist-experiment-b",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Prototipe web akademik GoRide Assist (Eksperimen B) — fondasi modular Vite + HTML/CSS/JS ES Modules.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:unit": "vitest run",
+    "test:unit:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}

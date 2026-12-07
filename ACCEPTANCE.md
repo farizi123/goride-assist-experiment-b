@@ -36,9 +36,45 @@ Uji perilaku, bukan tampilan saja. Gunakan data simulasi dengan fixture biaya `R
 | TC-16 | Navigasi keyboard | Fokus logis & terlihat; kontrol utama dan ARIA live feedback berfungsi | Not Run |
 
 ## 4. Hasil Eksekusi
+
+Pengujian dilakukan menggunakan Vitest untuk unit test dan Playwright untuk pengujian end-to-end pada browser.
+
+### Ringkasan Hasil
+
+| Jenis Pengujian | Hasil | Keterangan |
+|---|---|---|
+| Unit Test Tahap 2 | Pass | 10 dari 10 test berhasil |
+| Unit Test Tahap 3 | Pass | 17 dari 17 test berhasil |
+| Total Unit Test | Pass | 27 dari 27 test berhasil |
+| End-to-End Playwright | Pass | 2 dari 2 test berhasil |
+| Production Build | Pass | `npm run build` berhasil |
+
+### Hasil Test Case
+
 | ID | Status | Bukti/catatan | Defect |
 |---|---|---|---|
-| TC-01–TC-16 | Not Run | Isi setelah pengujian unit (Vitest) dan browser (Playwright) dijalankan | |
+| TC-01 | Not Run | Belum ada assertion khusus untuk nama pengemudi dan label simulasi pada halaman Pengemudi & Kendaraan | - |
+| TC-02 | Not Run | Belum ada assertion khusus untuk model, warna, dan nomor kendaraan pada halaman Pengemudi & Kendaraan | - |
+| TC-03 | Not Run | Pemilihan status Cocok dilakukan dalam E2E, tetapi tampilan statusnya belum diperiksa secara langsung | - |
+| TC-04 | Pass | Playwright menguji status Tidak cocok, peringatan keselamatan, dan pemblokiran konfirmasi simulasi | - |
+| TC-05 | Pass | Playwright menguji lokasi awal kosong dan validasi wajib diisi | - |
+| TC-06 | Not Run | Penyimpanan lokasi dan petunjuk diuji pada unit test, tetapi hasil lengkap pada Ringkasan Akhir belum diverifikasi | - |
+| TC-07 | Pass | Unit test dan Playwright menguji metode Tunai dengan nominal otomatis Rp18.000 | - |
+| TC-08 | Pass | Unit test dan Playwright menguji metode Digital simulasi dengan nominal otomatis Rp18.000 | - |
+| TC-09 | Pass | Unit test dan Playwright menguji alokasi kombinasi tepat Rp10.000 + Rp8.000 | - |
+| TC-10 | Pass | Pengujian membuktikan alokasi kurang dan nominal salah satu metode Rp0 memblokir konfirmasi | - |
+| TC-11 | Pass | Pengujian membuktikan kelebihan alokasi pembayaran memblokir konfirmasi | - |
+| TC-12 | Pass | Unit test dan Playwright menguji penolakan nominal negatif dan input nonnumerik | - |
+| TC-13 | Pass | Konfirmasi berhasil setelah kendaraan cocok, lokasi valid, dan pembayaran tepat Rp18.000 | - |
+| TC-14 | Pass | Unit test dan Playwright menguji persistensi state setelah refresh | - |
+| TC-15 | Not Run | Pengujian viewport 375 × 812 dilakukan pada Beranda dan Pengemudi & Kendaraan, belum seluruh halaman | - |
+| TC-16 | Not Run | Navigasi keyboard dengan Enter diuji, tetapi pengujian fokus seluruh kontrol dan ARIA live feedback belum lengkap | - |
+
+### Kesimpulan Pengujian
+
+Berdasarkan pengujian yang telah dijalankan, fitur utama pembayaran simulasi, validasi lokasi, pencocokan kendaraan, konfirmasi penyelesaian, persistensi data, dan reset telah memperoleh bukti pengujian.
+
+Beberapa test case masih berstatus Not Run karena belum memiliki pemeriksaan langsung yang sesuai dengan skenario penerimaannya. Pengujian lanjutan diperlukan sebelum seluruh kriteria penerimaan dapat dinyatakan terpenuhi.
 
 ## 5. Definition of Done
 Semua Must Have diimplementasikan dan diuji; kasus pembayaran kritis dan pemblokiran `Tidak cocok` lulus; tidak ada blocker yang diketahui; responsif; aksesibilitas keyboard & ARIA live feedback terverifikasi; label simulasi jelas; uji Vitest dan Playwright lulus; dokumentasi/changelog diperbarui; source code dapat dijalankan dengan Vite; deployment Vercel diverifikasi melalui URL publik.

@@ -1,0 +1,50 @@
+:root {
+  /* Warna inti sesuai DESIGN-SYS.md */
+  --color-primary: #176B5B;
+  --color-primary-hover: #115447;
+  --color-accent: #D9F2EA;
+  --color-text: #17231F;
+  --color-muted: #55635D;
+  --color-surface: #FFFFFF;
+  --color-background: #F5F8F6;
+  --color-border: #DCE5E0;
+  --color-success: #18794E;
+  --color-warning: #8A5B00;
+  --color-danger: #B42318;
+
+  /* Token turunan aksesibilitas & status */
+  --color-on-primary: #FFFFFF;
+  --color-focus: #0E4D41;
+  --color-success-bg: #E8F6EE;
+  --color-warning-bg: #FEF6E6;
+  --color-danger-bg: #FDECEB;
+
+  /* Tipografi */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --text-h1-mobile: 1.5rem;
+  --text-h1-desktop: 1.875rem;
+  --text-h2: 1.375rem;
+  --text-h3: 1.0625rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --line-height-base: 1.5;
+
+  /* Skala spacing (4, 8, 12, 16, 24, 32, 40, 48 px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+
+  /* Layout & bentuk */
+  --container-max: 1140px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 3px rgba(23, 35, 31, 0.06), 0 4px 14px rgba(23, 35, 31, 0.04);
+  --transition-fast: 150ms ease;
+}

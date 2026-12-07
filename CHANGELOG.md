@@ -2,6 +2,71 @@
 
 Catat perubahan yang benar-benar dilakukan. Format tanggal `YYYY-MM-DD`.
 
+## [0.5.0] - 2026-12-07
+
+### Added
+- Implementasi UX-05: pilihan metode pembayaran `Tunai`, `Digital simulasi`, dan `Kombinasi` dengan nominal otomatis sesuai total biaya `Rp18.000`.
+- Implementasi UX-06: validasi alokasi pembayaran kombinasi, termasuk nominal tunai dan digital simulasi, validasi nilai positif, serta pemeriksaan total pembayaran.
+- Implementasi UX-07: informasi total biaya, alokasi pembayaran, dan selisih pembayaran dalam format Rupiah.
+- Implementasi UX-08: konfirmasi penyelesaian simulasi dengan prasyarat kendaraan berstatus `Cocok`, lokasi penjemputan valid, dan total pembayaran tepat.
+- Implementasi UX-10: reset simulasi dan persistensi state menggunakan LocalStorage.
+- Unit test Tahap 3 pada `tests/unit/stage3.test.js` sebanyak 17 skenario pengujian.
+- Pengujian end-to-end Playwright untuk alur utama aplikasi dan responsivitas.
+
+### Tested
+- `npm run test:unit`: 27 dari 27 unit test berhasil.
+- `npm run test:e2e`: 2 dari 2 pengujian Playwright berhasil.
+- `npm run build`: berhasil membangun aplikasi untuk produksi menggunakan Vite.
+- Pengujian browser mencakup validasi lokasi wajib, pilihan pembayaran Tunai/Digital simulasi/Kombinasi, konfirmasi, pemblokiran penyelesaian ketika kendaraan tidak cocok, refresh, dan reset simulasi.
+- Pengujian responsivitas viewport smartphone dan navigasi keyboard berhasil.
+
+### Notes
+- Seluruh fitur utama simulasi telah diimplementasikan pada Tahap 2 dan Tahap 3.
+- Aplikasi masih menggunakan data dan pembayaran simulasi, bukan integrasi transaksi Gojek yang sebenarnya.
+- Deployment publik belum diverifikasi.
+- Source code implementasi belum dimasukkan ke commit GitHub.
+
+
+## [0.4.0] - 2026-12-01
+
+### Added
+- Implementasi UX-01 & UX-02 (informasi pengemudi & kendaraan simulasi) dan UX-03 (kontrol interaktif `Cocok` / `Tidak cocok`, peringatan keselamatan `role="alert"`, tombol periksa kembali kendaraan, dan status visual) di `src/pages/DriverVehiclePage.js`.
+- Implementasi UX-04 (form input wajib lokasi penjemputan awal kosong, petunjuk lokasi opsional, validasi kosong/spasi, notifikasi tersimpan, dan pemblokiran navigasi maju saat lokasi belum valid) di `src/pages/PickupPage.js` dan `src/main.js`.
+- Implementasi UX-09 (informasi perjalanan dinamis dari state & panduan keselamatan) di `src/pages/TripInfoPage.js`.
+- Sinkronisasi state pencocokan kendaraan dan titik penjemputan di `src/pages/HomePage.js` dan `src/pages/SummaryPage.js`.
+- Persistensi penuh untuk `currentPageId`, `vehicleMatch`, `pickupLocation`, dan `pickupHint` pada `src/state/store.js` dan `src/state/simulationData.js`, serta gaya komponen interaktif pada `src/styles/components.css`.
+- Unit test Vitest Tahap 2 pada `tests/unit/stage2.test.js` (10 skenario uji).
+
+### Tested
+- `npm run test:unit` (Vitest): `10 passed` dari `10 tests` (`tests/unit/stage2.test.js`, `40ms`).
+- `npm run build` (Vite): berhasil membangun `dist/` (`18 modules transformed` dalam `381ms`).
+- Pemeriksaan browser headless Chrome terhadap seluruh 6 halaman (`Beranda`, `Pengemudi & Kendaraan`, `Titik Penjemputan`, `Informasi Perjalanan`, `Pembayaran`, `Ringkasan Akhir`), pemilihan `Cocok`/`Tidak cocok`, validasi lokasi kosong/spasi/valid, persistensi setelah refresh, dan viewport mobile (`375×812` tanpa overflow horizontal).
+- Test case `TC-01`–`TC-16` di `ACCEPTANCE.md` tetap berstatus `Not Run` hingga seluruh fitur selesai dan pengujian akhir dijalankan.
+
+### Notes
+- Fitur pembayaran lengkap dan konfirmasi akhir simulasi belum diimplementasikan (dijadwalkan pada Tahap 3).
+- Belum dilakukan deployment, `git commit`, maupun `git push`.
+
+## [0.3.0] - 2026-12-01
+
+### Added
+- Konfigurasi proyek: `package.json`, `vite.config.js`, `vitest.config.js`, `playwright.config.js`, `.gitignore`, dan `index.html`.
+- Fondasi CSS Design System modular: `src/styles/tokens.css`, `src/styles/base.css`, `src/styles/components.css`.
+- Utilitas dan state awal simulasi: `src/utils/formatters.js`, `src/state/simulationData.js`, `src/state/store.js`.
+- Komponen kerangka antarmuka: `src/components/AppHeader.js`, `src/components/StepperNav.js`, `src/components/PageShell.js`, serta entry point `src/main.js`.
+- Kerangka 6 halaman utama: `src/pages/HomePage.js`, `src/pages/DriverVehiclePage.js`, `src/pages/PickupPage.js`, `src/pages/TripInfoPage.js`, `src/pages/PaymentPage.js`, `src/pages/SummaryPage.js`.
+- Direktori pengujian awal `tests/unit/` dan `tests/e2e/`.
+
+### Tested
+- `npm install` berhasil memasang `vite`, `vitest`, dan `@playwright/test` (`54 packages` ditambahkan).
+- `npm run build` berhasil membangun `dist/` (`18 modules transformed` dalam `201ms`).
+- Verifikasi aksesibilitas seluruh 6 halaman utama dan navigasi antarhalaman.
+- Test case `TC-01`–`TC-16` tetap berstatus `Not Run` karena fitur penuh belum diimplementasikan.
+
+### Notes
+- Tahap 1 hanya membangun fondasi dan kerangka 6 halaman; logika fitur lengkap belum diimplementasikan.
+- Belum dilakukan deployment.
+
 ## [0.2.0] - 2026-11-30
 
 ### Added
