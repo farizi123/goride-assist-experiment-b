@@ -123,4 +123,17 @@ Persona Ari provisional; Worksheet 5 yang tersedia belum berisi jawaban R1–R3;
 `UI-SPEC.md`, `DESIGN-SYS.md`, `INTERACTION.md`, `ACCEPTANCE.md`, `AGENTS.md`, `SOURCE-MAPPING.md`, `README-PAKET.md`, `.agents/skills/goride-assist-ux/SKILL.md` (beserta `references/` dan `examples/`), dan `CHANGELOG.md`. Dokumen pendukung memperinci PRD dan tidak boleh bertentangan. Jika ada konflik, laporkan sebelum implementasi.
 
 ## 16. Status
-Eksperimen B — PRD + UX Skill + dokumentasi lengkap telah direvisi dan diselaraskan sebelum implementasi. Repository: `goride-assist-experiment-b`. Source code dan deployment belum dibuat/diverifikasi hingga persetujuan tahap implementasi.
+Eksperimen B telah berhasil diimplementasikan berdasarkan PRD dan UX Skill yang telah disusun. Source code aplikasi telah diunggah ke repository GitHub dan berhasil di-deploy menggunakan Vercel. Pengujian lokal mencakup 27 unit test dan 2 end-to-end test yang seluruhnya berhasil. Deployment production juga telah berhasil dilakukan.
+
+## Deployment
+
+GoRide Assist – Experiment B telah berhasil di-deploy menggunakan Vercel.
+
+- **Production URL:** https://goride-assist-experiment-b.vercel.app/
+- **Platform:** Vercel
+- **Repository:** https://github.com/farizi123/goride-assist-experiment-b
+- **Build Tool:** Vite
+
+Aplikasi dapat diakses secara publik untuk mencoba alur simulasi perjalanan dari Beranda hingga Ringkasan Akhir.
+
+**Catatan:** GoRide Assist merupakan prototipe akademik. Seluruh data pengemudi, kendaraan, perjalanan, dan pembayaran adalah data simulasi. Aplikasi tidak terhubung dengan sistem resmi Gojek dan tidak memproses transaksi nyata.

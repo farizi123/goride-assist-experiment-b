@@ -22,11 +22,21 @@ Catat perubahan yang benar-benar dilakukan. Format tanggal `YYYY-MM-DD`.
 
 ### Notes
 - Seluruh fitur utama simulasi telah diimplementasikan pada Tahap 2 dan Tahap 3.
-- Aplikasi masih menggunakan data dan pembayaran simulasi, bukan integrasi transaksi Gojek yang sebenarnya.
-- Deployment publik belum diverifikasi.
-- Source code implementasi belum dimasukkan ke commit GitHub.
+- Aplikasi menggunakan data dan pembayaran simulasi, bukan integrasi transaksi Gojek yang sebenarnya.
+- Aplikasi berhasil di-deploy ke Vercel dan dapat diakses melalui URL publik.
+- Deployment menggunakan framework Vite dengan konfigurasi build untuk produksi.
+- Kesesuaian source code deployment dengan versi terbaru repository GitHub perlu dipastikan.
 
+### Deployment
+- **Status:** Berhasil di-deploy ke Production.
+- **Platform:** Vercel.
+- **Framework:** Vite.
+- **Production URL:** https://goride-assist-experiment-b.vercel.app/
+- **Repository:** https://github.com/farizi123/goride-assist-experiment-b
 
+Aplikasi dapat diakses secara publik untuk mencoba alur simulasi perjalanan dari Beranda hingga Ringkasan Akhir.
+
+**Catatan:** GoRide Assist merupakan prototipe akademik. Seluruh data pengemudi, kendaraan, perjalanan, dan pembayaran adalah data simulasi. Aplikasi tidak terhubung dengan sistem resmi Gojek dan tidak memproses transaksi nyata.
 ## [0.4.0] - 2026-12-01
 
 ### Added
