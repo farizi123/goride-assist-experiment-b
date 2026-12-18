@@ -120,3 +120,21 @@ Aplikasi dapat diakses secara publik untuk mencoba alur simulasi perjalanan dari
 ### Fixed
 ### Tested
 ### Deployment
+
+## [0.6.0] - 2026-12-18
+
+### Added
+- `ACCEPTANCE-CRITERIA.md`, salinan kriteria penerimaan dengan nama sesuai persyaratan pengumpulan.
+- `DESIGN-SYSTEM.md`, salinan sistem desain dengan nama sesuai persyaratan pengumpulan.
+- `INTERACTION-SPEC.md`, salinan spesifikasi interaksi dengan nama sesuai persyaratan pengumpulan.
+- `UX-SPEC.md`, spesifikasi pengalaman pengguna yang diturunkan dari PRD dan dokumen UX yang tersedia.
+- `COMPARISON-EXPERIMENT-A-AND-B.md`, perbandingan deskriptif pendekatan PRD Only dan PRD + UX Skill.
+
+### Changed
+- Memperbarui `AGENTS.md` dan `README-PAKET.md` agar merujuk nama dokumen yang diwajibkan.
+- Dokumen asli `ACCEPTANCE.md`, `DESIGN-SYS.md`, dan `INTERACTION.md` tetap dipertahankan untuk menjaga kompatibilitas referensi lama.
+
+### Notes
+- Penambahan dokumen tidak mengubah source code maupun hasil pengujian aplikasi.
+- Perbandingan eksperimen bersifat deskriptif berdasarkan artefak proyek; tidak mengklaim peningkatan usability tanpa data pengujian pengguna.
+- Pengujian UX dengan peserta manusia harus dilaporkan setelah benar-benar dilaksanakan.

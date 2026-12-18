@@ -137,3 +137,15 @@ GoRide Assist – Experiment B telah berhasil di-deploy menggunakan Vercel.
 Aplikasi dapat diakses secara publik untuk mencoba alur simulasi perjalanan dari Beranda hingga Ringkasan Akhir.
 
 **Catatan:** GoRide Assist merupakan prototipe akademik. Seluruh data pengemudi, kendaraan, perjalanan, dan pembayaran adalah data simulasi. Aplikasi tidak terhubung dengan sistem resmi Gojek dan tidak memproses transaksi nyata.
+
+## 20. Dokumen Pendukung Eksperimen B
+Dokumen berikut memperinci PRD tanpa menggantikan `README.md` sebagai sumber kebutuhan utama:
+
+- [`UX-SPEC.md`](UX-SPEC.md) — spesifikasi pengalaman pengguna.
+- [`UI-SPEC.md`](UI-SPEC.md) — struktur halaman dan komponen antarmuka.
+- [`DESIGN-SYSTEM.md`](DESIGN-SYSTEM.md) — sistem desain.
+- [`INTERACTION-SPEC.md`](INTERACTION-SPEC.md) — alur dan perilaku interaksi.
+- [`ACCEPTANCE-CRITERIA.md`](ACCEPTANCE-CRITERIA.md) — kriteria penerimaan dan skenario uji.
+- [`AGENTS.md`](AGENTS.md) — instruksi AI Coding Agent.
+- [UX Skill](.agents/skills/goride-assist-ux/SKILL.md) — prinsip, panduan, dan evaluasi UX.
+- [`COMPARISON-EXPERIMENT-A-AND-B.md`](COMPARISON-EXPERIMENT-A-AND-B.md) — perbandingan deskriptif Eksperimen A dan B.

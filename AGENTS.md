@@ -6,11 +6,13 @@ Proyek ini adalah GoRide Assist, prototipe web akademik untuk Eksperimen B.
 ## Wajib Dibaca Sebelum Coding
 1. `README.md` — PRD.
 2. `UI-SPEC.md` — struktur UI.
-3. `DESIGN-SYS.md` — token dan aturan visual.
-4. `INTERACTION.md` — perilaku interaksi.
-5. `ACCEPTANCE.md` — kriteria penerimaan dan test.
-6. `.agents/skills/goride-assist-ux/SKILL.md` — UX Skill.
-7. Referensi skill yang relevan.
+3. `DESIGN-SYSTEM.md` — token dan aturan visual.
+4. `INTERACTION-SPEC.md` — perilaku interaksi.
+5. `ACCEPTANCE-CRITERIA.md` — kriteria penerimaan dan test.
+6. `UX-SPEC.md` — kebutuhan dan prinsip pengalaman pengguna.
+7. `.agents/skills/goride-assist-ux/SKILL.md` — UX Skill.
+8. Referensi skill yang relevan.
+9. `COMPARISON-EXPERIMENT-A-AND-B.md` — konteks perbedaan pendekatan eksperimen.
 
 ## Prioritas Sumber
 - `README.md` menjadi dasar kebutuhan produk.
